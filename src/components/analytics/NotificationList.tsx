@@ -11,7 +11,13 @@ import { LuCalendar } from "react-icons/lu";
 import { CgLoadbarDoc } from "react-icons/cg";
 import { Button } from "@/components/ui/button";
 import { RiDeleteBin6Line } from "react-icons/ri";
-function RecentArticles({ recentArticles }: { recentArticles: unknown[] }) {
+import { Notification } from "@/components/notifications/notification.type";
+
+function RecentArticles({
+  recentArticles,
+}: {
+  recentArticles: Notification[];
+}) {
   return (
     <Card>
       <CardHeader className="flex  sm:flex-row sm:items-center justify-between gap-2">
@@ -48,7 +54,7 @@ function RecentArticles({ recentArticles }: { recentArticles: unknown[] }) {
                 <div className="flex  sm:items-center gap-2  sm:gap-4">
                   <p className="text-sm text-gray-500 flex items-center gap-2">
                     <LuCalendar size={15} />
-                    {article.date}
+                    {article.time}
                   </p>
                 </div>
               </div>

@@ -58,10 +58,14 @@ function AnalyticsLayout() {
         <RecentArticles
           recentArticles={[
             {
-              id: 1,
-              title: "Article 1",
-              description: "Description 1",
-              date: "2021-01-01",
+              id: "1",
+              title: "New Campaign Launch",
+              message:
+                "A new fundraising campaign has been launched successfully",
+              type: "success",
+              time: "2024-01-15",
+              read: false,
+              createdAt: "2024-01-15T10:00:00Z",
             },
           ]}
         />
